@@ -6,8 +6,8 @@ import requests
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-TOKEN = "8766257927:AAH1bxsIrmibEy-j_V4ESynSuYhqeBe1sEI"
-ADMIN_ID = 7715729113  # আপনার টেলিগ্রাম আইডি এখানে দিন
+TOKEN = "9016223209:AAElXl1MiEep9m4UDPwRytmpkHAHoh5bkFc"
+ADMIN_ID = 8361587941  # আপনার টেলিগ্রাম আইডি এখানে দিন
 bot = telebot.TeleBot(TOKEN)
 API_URL = "https://api-merchant.carrybee.com/api/v2/merchant/register"
 
